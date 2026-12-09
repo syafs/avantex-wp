@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    # Only the must-use plugins folder is deployed. Core, themes, plugins and
+    # uploads are managed by WordPress itself and are never touched by this deploy.
+    - export DEPLOYPATH=/home/avantexc/public_html/wp-content/mu-plugins/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -R mu-plugins/. $DEPLOYPATH

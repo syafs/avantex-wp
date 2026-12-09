@@ -1,0 +1,13 @@
+# Backups and database dumps — contain wp-config secrets and user data. Never commit.
+*.tar.gz
+*.zip
+*.sql
+_backups/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
